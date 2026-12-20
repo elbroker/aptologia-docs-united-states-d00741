@@ -1,0 +1,14 @@
+# Arlington, MA Housing Market & Home Prices (2026)
+
+> The typical home in Arlington, MA is worth $933,800. Prices in Middlesex County are up 46% over five years. The typical rent is $2,082 a month.
+
+## At a glance
+
+1. The typical home in Arlington, MA is worth $933,800. Prices in Middlesex County are up 46% over five years. The typical rent is $2,082 a month.
+2. What is the typical home price in Arlington, MA? The typical home in Arlington, MA is worth $933,800. Prices in Middlesex County are up 46% over five years. The typical rent is $2,082 a month.
+3. Have home prices gone up in Arlington, MA? Prices in Middlesex County are up 83% over ten years, through 2025. In 2025 alone they went up 4%.
+4. Is it expensive to buy in Arlington, MA? A typical home costs 6.2 years of the typical household income. Across the U.S. it is 4.1.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/ma/arlington/housing-market](https://www.aptologia.com/us/home/ma/arlington/housing-market)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
