@@ -1,0 +1,12 @@
+# 2-Bedroom Apartments for Rent in ZIP 78654 (Marble Falls area)
+
+> 2-Bedroom Apartments for Rent in ZIP 78654 (Marble Falls area): 55 listings, from $1,078. Median $1,780/mo. Prices in USD per month. Figures from active…
+
+## Key figures
+
+1. How many 2-bedroom apartments for rent in ZIP 78654 (Marble Falls area) are there? 55 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of 2-bedroom apartments for rent in ZIP 78654 (Marble Falls area)? There are 55 2-bedroom apartments for rent in ZIP 78654 (Marble Falls area) today. The median rent is $1,780 per month; 8 in 10 are between $1,100 and $2,060. Per sq ft: $1.52.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/marble-falls-tx/78654/2-bedrooms](https://www.aptologia.com/us/rent/marble-falls-tx/78654/2-bedrooms)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
