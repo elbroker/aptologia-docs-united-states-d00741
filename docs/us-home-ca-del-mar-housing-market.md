@@ -1,0 +1,14 @@
+# Del Mar, CA Housing Market & Home Prices (2026)
+
+> The typical home in Del Mar, CA is worth $2,000,000+. Prices in San Diego County are up 54% over five years. The typical rent is $3,500+ a month.
+
+## Key figures
+
+1. Is it expensive to buy in Del Mar, CA? A typical home costs 10.0 years of the typical household income. Across the U.S. it is 4.1.
+2. The typical home in Del Mar, CA is worth $2,000,000+. Prices in San Diego County are up 54% over five years. The typical rent is $3,500+ a month.
+3. What is the typical home price in Del Mar, CA? The typical home in Del Mar, CA is worth $2,000,000+. Prices in San Diego County are up 54% over five years. The typical rent is $3,500+ a month.
+4. Have home prices gone up in Del Mar, CA? Prices in San Diego County are up 99% over ten years, through 2025. In 2025 alone they went up 1%.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/ca/del-mar/housing-market](https://www.aptologia.com/us/home/ca/del-mar/housing-market)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
